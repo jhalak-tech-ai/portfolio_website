@@ -15,11 +15,11 @@
     }
 
     :root {
-      --primary: #4f46e5;        /* indigo */
+      --primary: #4f46e5;        
       --primary-light: #818cf8;
-      --secondary: #0f172a;      /* slate-900 */
-      --accent: #06b6d4;         /* cyan */
-      --light-bg: #f8fafc;       /* slate-50 */
+      --secondary: #0f172a;      
+      --accent: #06b6d4;         
+      --light-bg: #f8fafc;       
       --card-bg: #ffffff;
       --text-dark: #1e293b;
       --text-muted: #475569;
@@ -27,7 +27,6 @@
       --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.04);
       --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.08);
       --radius-md: 16px;
-      --radius-sm: 12px;
       --transition: 0.25s ease;
     }
 
@@ -43,7 +42,6 @@
       padding: 0 1rem;
     }
 
-    /* containers */
     .container {
       max-width: 1200px;
       margin: 0 auto;
@@ -94,7 +92,6 @@
       color: var(--primary);
     }
 
-    /* mobile nav toggle (simple) */
     .menu-toggle {
       display: none;
       font-size: 1.5rem;
@@ -118,34 +115,32 @@
       flex: 1 1 350px;
     }
 
-    .hero-content .greet {
-      font-size: 1rem;
-      font-weight: 500;
-      color: var(--primary);
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      margin-bottom: 0.5rem;
-    }
-
     .hero-content h1 {
-      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      font-size: clamp(2.4rem, 6vw, 3.6rem);
       font-weight: 800;
-      line-height: 1.2;
+      line-height: 1.15;
       letter-spacing: -0.03em;
       color: var(--secondary);
       margin-bottom: 0.75rem;
     }
 
     .hero-content .tagline {
-      font-size: 1.2rem;
-      font-weight: 500;
+      font-size: 1.25rem;
+      font-weight: 600;
       color: var(--primary);
-      margin-bottom: 1rem;
+      margin-bottom: 1.2rem;
     }
 
     .hero-content p {
       color: var(--text-muted);
-      max-width: 600px;
+      max-width: 620px;
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+    }
+
+    .hero-content .opportunities {
+      color: var(--text-muted);
+      max-width: 620px;
       margin-bottom: 1.8rem;
       font-size: 1.05rem;
     }
@@ -288,11 +283,64 @@
       box-shadow: var(--shadow-sm);
       transition: all var(--transition);
       height: 100%;
+      display: flex;
+      flex-direction: column;
     }
 
     .exp-item:hover, .project-item:hover {
       box-shadow: var(--shadow-md);
       border-color: var(--primary-light);
+    }
+
+    .project-item .project-links {
+      margin-top: auto;
+      padding-top: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .project-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 1.25rem;
+      border-radius: 40px;
+      transition: all var(--transition);
+      border: 1.5px solid transparent;
+      cursor: pointer;
+    }
+
+    .project-btn.github {
+      background: var(--secondary);
+      color: white;
+      border-color: var(--secondary);
+    }
+
+    .project-btn.github:hover {
+      background: #1e293b;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.3);
+    }
+
+    .project-btn.demo {
+      background: transparent;
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    .project-btn.demo:hover {
+      background: var(--primary);
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.3);
+    }
+
+    .project-btn i {
+      font-size: 1rem;
     }
 
     .exp-header {
@@ -441,7 +489,8 @@
         padding: 1.5rem 1rem 3rem;
       }
 
-      .hero-content p {
+      .hero-content p,
+      .hero-content .opportunities {
         margin-left: auto;
         margin-right: auto;
       }
@@ -491,21 +540,15 @@
       .card, .exp-item, .project-item {
         padding: 1.25rem;
       }
+
+      .project-btn {
+        width: 100%;
+        justify-content: center;
+      }
     }
 
-    /* utility spacing */
     .section {
       margin: 3.5rem 0;
-    }
-
-    .mt-2 { margin-top: 0.5rem; }
-    .mt-3 { margin-top: 1rem; }
-    .mb-2 { margin-bottom: 0.5rem; }
-
-    /* icon link inside badges */
-    .cert-link i {
-      font-size: 0.8rem;
-      margin-left: 4px;
     }
   </style>
 </head>
@@ -527,13 +570,14 @@
   <!-- HERO / HOME -->
   <section id="home" class="hero container">
     <div class="hero-content">
-      <div class="greet">Hello, I’m</div>
       <h1>Jhalak Arora</h1>
-      <div class="tagline">Data Analyst · AI/ML Enthusiast</div>
+      <div class="tagline">Aspiring Data Analyst | Python Developer | AI/ML Enthusiast</div>
       <p>
-        BSc (Hons) Computer Science graduate with a strong foundation in Data Analysis, Python, SQL, Excel,
-        Power BI, Generative AI and Machine Learning. I transform raw data into meaningful insights and
-        aim to build a career as an AI/ML Engineer.
+        Computer Science graduate passionate about transforming data into insights and building
+        intelligent applications using Python, SQL, data analytics and machine learning.
+      </p>
+      <p class="opportunities">
+        Currently exploring opportunities in Data Analytics, Python Development and AI/ML.
       </p>
       <div class="contact-links">
         <a href="mailto:jhalakarora5555@gmail.com"><i class="fas fa-envelope"></i> Email</a>
@@ -600,7 +644,10 @@
   <section id="projects" class="container section">
     <h2 class="section-title">Projects</h2>
     <div class="grid-2">
-      <!-- AI Chatbot Project -->
+      
+      <!-- ========================================== -->
+      <!-- PROJECT 1: AI CHATBOT                      -->
+      <!-- ========================================== -->
       <div class="project-item">
         <div class="project-title"><i class="fas fa-robot" style="color: var(--primary);"></i> AI Chatbot</div>
         <p class="project-desc">
@@ -608,8 +655,20 @@
           gives recommendations, and engages in friendly conversation. Powered by advanced language models,
           it ensures smooth and useful digital companion experience.
         </p>
+        <div class="project-links">
+          
+          <!-- ⬇️ ⬇️ ⬇️ PASTE AI CHATBOT LIVE DEMO LINK HERE ⬇️ ⬇️ ⬇️ -->
+          <a href="https://chatbot-by-jhalak.onrender.com/" class="project-btn demo" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
+            <i class="fas fa-external-link-alt"></i> Live Demo
+          </a>
+          <!-- ⬆️ ⬆️ ⬆️ Replace the "#" above with your Live Demo link ⬆️ ⬆️ ⬆️ -->
+
+        </div>
       </div>
-      <!-- IPL Data Analysis Project (NEW) -->
+
+      <!-- ========================================== -->
+      <!-- PROJECT 2: IPL DATA ANALYSIS               -->
+      <!-- ========================================== -->
       <div class="project-item">
         <div class="project-title"><i class="fas fa-chart-line" style="color: var(--primary);"></i> IPL Data Analysis</div>
         <p class="project-desc">
@@ -624,7 +683,17 @@
           <li>Visualized toss decision patterns and their correlation with match results.</li>
           <li>Built dashboards and charts to present actionable insights.</li>
         </ul>
+        <div class="project-links">
+          
+          <!-- ⬇️ ⬇️ ⬇️ PASTE IPL DATA ANALYSIS GITHUB LINK HERE ⬇️ ⬇️ ⬇️ -->
+          <a href="https://github.com/jhalak-tech-ai/Data-Analysis-of-IPL-dataset" class="project-btn github" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
+            <i class="fab fa-github"></i> GitHub Repo
+          </a>
+          <!-- ⬆️ ⬆️ ⬆️ Replace the "#" above with your GitHub link ⬆️ ⬆️ ⬆️ -->
+
+        </div>
       </div>
+
     </div>
   </section>
 
@@ -678,7 +747,6 @@
           <span class="badge"><i class="fas fa-check-circle"></i> Data Analysis with Python – Infosys Springboard</span>
           <span class="badge"><i class="fas fa-check-circle"></i> ChatGPT for Data Science & ML – Infosys</span>
           <span class="badge"><i class="fas fa-check-circle"></i> Data Analysis with GenAI – DUCAT</span>
-          <!-- NEW: Pandas certification from Kaggle Learn -->
           <span class="badge"><i class="fas fa-check-circle"></i> Pandas – Kaggle Learn</span>
         </div>
       </div>
@@ -745,16 +813,16 @@
     <p>© 2026 Jhalak Arora. All rights reserved. Built with <i class="fas fa-heart" style="color: var(--primary);"></i></p>
   </footer>
 
-  <!-- JavaScript: mobile menu toggle -->
+  <!-- JavaScript: mobile menu toggle & link check -->
   <script>
     (function() {
+      // Mobile nav toggle
       const toggle = document.getElementById('menuToggle');
       const navLinks = document.getElementById('navLinks');
       if (toggle && navLinks) {
         toggle.addEventListener('click', function(e) {
           e.preventDefault();
           navLinks.classList.toggle('active');
-          // change icon
           const icon = toggle.querySelector('i');
           if (navLinks.classList.contains('active')) {
             icon.classList.remove('fa-bars');
@@ -774,6 +842,17 @@
             const icon = toggle.querySelector('i');
             icon.classList.remove('fa-times');
             icon.classList.add('fa-bars');
+          }
+        });
+      });
+
+      // Safety check: warn the user if they haven't replaced the "#" with a real link yet
+      document.querySelectorAll('.project-btn').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+          // Check if the link is just "#" or empty
+          if (this.getAttribute('href') === '#' || this.getAttribute('href') === '') {
+            e.preventDefault();
+            alert('⚠️ Link Not Added Yet!\n\nPlease go into your HTML code, find the highlighted green button, and replace the href="#" with your actual URL.');
           }
         });
       });
