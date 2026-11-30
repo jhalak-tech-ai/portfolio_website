@@ -92,6 +92,28 @@
       color: var(--primary);
     }
 
+    /* Download CV Button in Nav */
+    .nav-links .btn-cv {
+      background-color: var(--primary);
+      color: white !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all var(--transition);
+      box-shadow: 0 4px 10px rgba(79, 70, 229, 0.2);
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav-links .btn-cv:hover {
+      background-color: #4338ca;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(79, 70, 229, 0.35);
+    }
+
     .menu-toggle {
       display: none;
       font-size: 1.5rem;
@@ -495,6 +517,11 @@
         display: block;
       }
 
+      .nav-links .btn-cv {
+        width: 100%;
+        justify-content: center;
+      }
+
       .hero {
         flex-direction: column-reverse;
         text-align: center;
@@ -576,6 +603,16 @@
       <a href="#experience">Experience</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
+      
+      <!-- ========================================== -->
+      <!-- ⬇️ PUT YOUR PDF FILE NAME HERE ⬇️ -->
+      <!-- ========================================== -->
+      <!-- Change 'Jhalak_Arora_Resume.pdf' to the exact name of your PDF file -->
+      <a href="Jhalak Arora resume (DA).pdf" download class="btn-cv" target="_blank" style="background-color: #bbf7d0; color: #000 !important; border: 1.5px solid #22c55e;">
+        <i class="fas fa-download"></i> Download CV
+      </a>
+      <!-- ⬆️ PUT YOUR PDF FILE NAME HERE ⬆️ -->
+
     </div>
   </nav>
 
@@ -704,7 +741,7 @@
         </p>
         <div class="project-links">
           <!-- ⬇️ REPLACE WITH YOUR IPL LINK ⬇️ -->
-          <a href="https://github.com/jhalak-tech-ai/Data-Analysis-of-IPL-dataset" class="project-btn github" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
+          <a href="#" class="project-btn github" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
             <i class="fab fa-github"></i> GitHub Repo
           </a>
           <!-- ⬆️ REPLACE WITH YOUR IPL LINK ⬆️ -->
@@ -734,7 +771,7 @@
         </ul>
         <div class="project-links">
           <!-- ⬇️ REPLACE WITH YOUR AI CHATBOT LINK ⬇️ -->
-          <a href="https://chatbot-by-jhalak.onrender.com/" class="project-btn demo" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
+          <a href="#" class="project-btn demo" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
             <i class="fas fa-external-link-alt"></i> View Project
           </a>
           <!-- ⬆️ REPLACE WITH YOUR AI CHATBOT LINK ⬆️ -->
@@ -872,35 +909,4 @@
           if (navLinks.classList.contains('active')) {
             icon.classList.remove('fa-bars');
             icon.classList.add('fa-times');
-          } else {
-            icon.classList.remove('fa-times');
-            icon.classList.add('fa-bars');
-          }
-        });
-      }
-
-      // Close mobile nav when a link is clicked
-      document.querySelectorAll('.nav-links a').forEach(link => {
-        link.addEventListener('click', () => {
-          if (window.innerWidth <= 768 && navLinks.classList.contains('active')) {
-            navLinks.classList.remove('active');
-            const icon = toggle.querySelector('i');
-            icon.classList.remove('fa-times');
-            icon.classList.add('fa-bars');
-          }
-        });
-      });
-
-      // Safety check: warn the user if they haven't replaced the "#" with a real link yet
-      document.querySelectorAll('.project-btn').forEach(btn => {
-        btn.addEventListener('click', function(e) {
-          if (this.getAttribute('href') === '#' || this.getAttribute('href') === '') {
-            e.preventDefault();
-            alert('⚠️ Link Not Added Yet!\n\nPlease go into your HTML code, find the highlighted green button, and replace the href="#" with your actual URL.');
-          }
-        });
-      });
-    })();
-  </script>
-</body>
-</html>
+         
