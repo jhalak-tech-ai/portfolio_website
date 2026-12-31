@@ -748,6 +748,34 @@
         </div>
       </div>
 
+      <!-- Blinkit Retail Analytics Dashboard -->
+      <div class="project-item">
+        <div class="project-title"><i class="fas fa-store" style="color: var(--primary);"></i> Blinkit Retail Analytics Dashboard <span style="font-size: 1rem; font-weight: 500; color: var(--text-muted);">| Python & Streamlit</span></div>
+        <p class="project-desc">
+          Developed an interactive retail analytics dashboard to analyze Blinkit's grocery sales data and uncover meaningful business insights. The project focuses on exploring sales performance, understanding product-level trends, analyzing outlet characteristics, and presenting key performance indicators through interactive visualizations.
+        </p>
+        <p style="font-weight: 600; margin-top: 1rem; margin-bottom: 0.3rem; color: var(--secondary);">Key Highlights:</p>
+        <ul>
+          <li>Built an interactive sales performance dashboard with KPI-based business monitoring.</li>
+          <li>Analyzed top-performing product categories and item-level sales trends.</li>
+          <li>Examined sales distribution across outlet types, sizes, and locations.</li>
+          <li>Explored relationships between product characteristics and sales.</li>
+          <li>Implemented data filtering and visual exploration for business-oriented insights.</li>
+          <li>Performed data cleaning and transformation to prepare raw retail data for analysis.</li>
+        </ul>
+        <p style="margin-top: 1.2rem; font-weight: 600; font-size: 0.9rem; color: var(--text-dark);">
+          <i class="fas fa-code" style="color: var(--primary);"></i> Technologies: 
+          <span style="font-weight: 500; color: var(--text-muted);">Python, Pandas, NumPy, Streamlit, Data Cleaning, Data Visualization</span>
+        </p>
+        <div class="project-links">
+          <!-- ⬇️ BLINKIT PROJECT LINK ⬇️ -->
+          <a href="https://github.com/jhalak-tech-ai/Blinkit_retail_analysis" class="project-btn github" target="_blank" rel="noopener noreferrer" style="background-color: #bbf7d0; color: #000; border-color: #22c55e;">
+            <i class="fab fa-github"></i> GitHub Repo
+          </a>
+          <!-- ⬆️ BLINKIT PROJECT LINK ⬆️ -->
+        </div>
+      </div>
+
     </div>
 
     <!-- ============================================== -->
@@ -879,7 +907,7 @@
   <section id="contact" class="container" style="margin-bottom: 1rem;">
     <h2 class="section-title">Get in touch</h2>
     <div class="card" style="text-align: center;">
-      <p style="margin-bottom: 1.2rem; font-size: 1.1rem;">I’m open to opportunities and collaborations. Let’s connect!</p>
+      <p style="margin-bottom: 1.2rem; font-size: 1.1rem;">I'm open to opportunities and collaborations. Let's connect!</p>
       <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
         <a href="mailto:jhalakarora5555@gmail.com" style="text-decoration: none; background: var(--primary); color: white; padding: 0.9rem 2rem; border-radius: 40px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: 0.2s;">
           <i class="fas fa-paper-plane"></i> Send Email
@@ -895,7 +923,7 @@
     <p>© 2026 Jhalak Arora. All rights reserved. Built with <i class="fas fa-heart" style="color: var(--primary);"></i></p>
   </footer>
 
-  <!-- JavaScript: mobile menu toggle & link check -->
+  <!-- JavaScript: mobile menu toggle -->
   <script>
     (function() {
       // Mobile nav toggle
@@ -909,4 +937,13 @@
           if (navLinks.classList.contains('active')) {
             icon.classList.remove('fa-bars');
             icon.classList.add('fa-times');
-         
+          } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
